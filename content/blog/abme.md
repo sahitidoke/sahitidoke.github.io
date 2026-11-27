@@ -28,7 +28,6 @@ description = ""
 <section class="cmd-block" id="dislikes">
 <h2 class="eyebrow"><span class="cmd">cat dislikes.txt >&2</span> <span class="comment"># things i dislike</span></h2>
 <ul class="marked dislike">
-<li> Thinking </li>
 <li> Loud noises </li>
 <li> Incorrect usage of who/whom </li>
 <li> Epistemic pedantism </li>
