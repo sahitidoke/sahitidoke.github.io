@@ -5,9 +5,9 @@
 {% set writing = get_section(path="writing/_index.md") %}
 
 <section class="eyebrow-section cmd-block" id="posts">
-    <h2 class="eyebrow"><span class="cmd">ls -lt ~/blog/</span> <span class="comment"># writing</span></h2>
+    <h2 class="eyebrow"><span class="cmd">ls -ltr ~/blog/</span> <span class="comment"># writing</span></h2>
     <ul class="blog-posts">
-        {% for page in writing.pages %}
+        {% for page in writing.pages | reverse %}
             <li>
                 <span>
                     <i>

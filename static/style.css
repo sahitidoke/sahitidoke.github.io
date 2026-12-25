@@ -193,6 +193,10 @@ main img {
   max-width: 100%;
   height: auto;
 }
+main .katex-display {
+  overflow-x: auto;
+  padding: 0.25em 0;
+}
 html {
   overflow-x: hidden;
 }
